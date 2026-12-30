@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm [Your Name] — [Your Focus]
 
-<!--
-**motidan66/motidan66** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Short 2–3 sentence intro covering what you're building or learning right now.
 
-Here are some ideas to get you started:
+## Projects
+* **[Domain-Mapper](https://github.com/motidan66/Domain-Mapper)** — One-line summary of what it does.
+* **[Checker](https://github.com/motidan66/Checker)** — One-line summary.
+* **[GhostLogin](https://github.com/motidan66/GhostLogin)** — One-line summary.
+* **[Vulner](https://github.com/motidan66/Vulner)** — One-line summary.
+* **[Analyzer](https://github.com/motidan66/Analyzer)** — One-line summary.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Connect
+* [LinkedIn](https://www.linkedin.com/in/moti-daniely-09b833431/)
