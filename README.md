@@ -1,5 +1,5 @@
 # Hi, I'm Moti! 
-a Junior Cybersecurity Analyst focused on defensive security, log analysis, and bash automation.
+# A Junior Cybersecurity Analyst focused on defensive security, log analysis, and bash automation.
 
 Hello and welcome to my landing page. I'm building hands-on security and automation tools while studying defensive and offensive workflows.
 
