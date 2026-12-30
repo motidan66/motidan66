@@ -4,8 +4,6 @@ Hello and welcome to my landing page. I'm building hands-on security and automat
 
 ## 👨‍💻 Cybersecurity Projects
 
-<img src="./assets/bash-icon.png" alt="Bash and CLI scripts" width="48" />
-
 - **Active Directory Enumeration (Penetration Testing)**
   - [Domain-Mapper](https://github.com/motidan66/Domain-Mapper) — Maps AD structure and domain objects for reconnaissance.
 - **Credential & Auth Auditing**
@@ -18,4 +16,4 @@ Hello and welcome to my landing page. I'm building hands-on security and automat
 
 ## 👋 Connect with me
 
-[![LinkedIn](https://cdn.simpleicons.org/linkedin/0A66C2)](https://www.linkedin.com/in/moti-daniely-09b833431/)
+- [LinkedIn](https://www.linkedin.com/in/moti-daniely-09b833431/)
